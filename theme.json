@@ -1,7 +1,7 @@
 {
   "name": "Yro Yamada",
   "description": "Dark neon Yro Yamada inspired theme. Black void with purple energy.",
-  "version": "1.5",
+  "version": "1.6",
   "authors": [
     {
       "name": "rik.msi",
@@ -71,13 +71,13 @@
     ],
 
     "BACKGROUND_PRIMARY": [
-      "#05030a",
-      "#eee8ff"
+      "#050008",
+      "#f0e8ff"
     ],
 
     "BACKGROUND_SECONDARY": [
-      "#090512",
-      "#e5ddff"
+      "#080010",
+      "#e8ddff"
     ],
 
     "BACKGROUND_SECONDARY_ALT": [
@@ -141,8 +141,8 @@
     ],
 
     "CHAT_BACKGROUND": [
-      "#05030a",
-      "#eee8ff"
+      "#080010",
+      "#f0e8ff"
     ],
 
     "EMBED_BACKGROUND": [
