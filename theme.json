@@ -1,7 +1,7 @@
 {
   "name": "Yro Yamada",
   "description": "Dark neon Yro Yamada inspired theme. Black void with purple energy.",
-  "version": "1.0",
+  "version": "1.4",
   "authors": [
     {
       "name": "rik.msi",
@@ -464,7 +464,7 @@
 
   "background": {
     "blur": 0.3,
-    "url": ""
+    "url": "https://raw.githubusercontent.com/Fern-a11y/Yra-Yamada/refs/heads/main/IMG_3602.jpeg"
   },
 
   "plus": {
